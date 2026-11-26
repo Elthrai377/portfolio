@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" font-family="Lato, Helvetica, Arial, sans-serif">
+  <rect width="1100" height="620" fill="#000"/>
+
+  <!-- Clients -->
+  <g fill="#171717" stroke="#4d4d4d" stroke-width="1.5">
+    <rect x="40" y="95" width="200" height="70"/>
+    <rect x="40" y="255" width="200" height="70"/>
+    <rect x="40" y="415" width="200" height="70"/>
+  </g>
+  <g fill="#fff" font-size="22" text-anchor="middle">
+    <text x="140" y="138">Client 1</text>
+    <text x="140" y="298">Client 2</text>
+    <text x="140" y="458">Client n</text>
+  </g>
+
+  <!-- Modes de transfert de part et d'autre du proxy -->
+  <text x="320" y="40" fill="#4177ff" font-size="18" text-anchor="middle">DOS client side</text>
+  <text x="320" y="62" fill="#9c9c9c" font-size="16" text-anchor="middle">active mode</text>
+  <text x="780" y="40" fill="#4177ff" font-size="18" text-anchor="middle">server side</text>
+  <text x="780" y="62" fill="#9c9c9c" font-size="16" text-anchor="middle">passive mode</text>
+
+  <!-- Proxy -->
+  <rect x="400" y="50" width="300" height="480" fill="#171717" stroke="#1947ba" stroke-width="2"/>
+  <text x="550" y="85" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">FTP proxy (C, Linux)</text>
+  <text x="550" y="512" fill="#9c9c9c" font-size="17" text-anchor="middle">active ⇄ passive translation</text>
+  <g fill="#000" stroke="#4d4d4d" stroke-width="1.5">
+    <rect x="430" y="105" width="240" height="50"/>
+    <rect x="430" y="265" width="240" height="50"/>
+    <rect x="430" y="425" width="240" height="50"/>
+  </g>
+  <g fill="#c9c9c9" font-size="19" text-anchor="middle">
+    <text x="550" y="137">process 1 (fork)</text>
+    <text x="550" y="297">process 2 (fork)</text>
+    <text x="550" y="457">process n (fork)</text>
+  </g>
+
+  <!-- Serveur FTP -->
+  <rect x="860" y="215" width="200" height="130" fill="#171717" stroke="#4d4d4d" stroke-width="1.5"/>
+  <text x="960" y="276" fill="#fff" font-size="22" text-anchor="middle">FTP server</text>
+  
+
+  <!-- Connexions de contrôle (trait plein) -->
+  <g stroke="#fff" stroke-width="2.5" fill="none">
+    <line x1="240" y1="120" x2="430" y2="120"/>
+    <line x1="240" y1="280" x2="430" y2="280"/>
+    <line x1="240" y1="440" x2="430" y2="440"/>
+    <line x1="670" y1="120" x2="860" y2="250"/>
+    <line x1="670" y1="280" x2="860" y2="270"/>
+    <line x1="670" y1="440" x2="860" y2="290"/>
+  </g>
+
+  <!-- Connexions de données (pointillés bleus) : actif côté clients DOS, passif côté serveur -->
+  <g stroke="#4177ff" stroke-width="2.5" stroke-dasharray="9 7" fill="none">
+    <line x1="240" y1="142" x2="430" y2="142"/>
+    <line x1="240" y1="302" x2="430" y2="302"/>
+    <line x1="240" y1="462" x2="430" y2="462"/>
+    <line x1="670" y1="142" x2="860" y2="300"/>
+    <line x1="670" y1="302" x2="860" y2="315"/>
+    <line x1="670" y1="462" x2="860" y2="330"/>
+  </g>
+
+  <!-- Légende -->
+  <line x1="60" y1="572" x2="130" y2="572" stroke="#fff" stroke-width="2.5"/>
+  <text x="145" y="579" fill="#c9c9c9" font-size="19">Control connection (commands)</text>
+  <line x1="470" y1="572" x2="540" y2="572" stroke="#4177ff" stroke-width="2.5" stroke-dasharray="9 7"/>
+  <text x="555" y="579" fill="#c9c9c9" font-size="19">Data connection (file transfers)</text>
+
+</svg>

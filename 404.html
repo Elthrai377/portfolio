@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rémi Sagnes — Portfolio</title>
+    <script>
+      // GitHub Pages sert ce fichier pour toute URL inconnue (ex: /portfolio/career).
+      // Le site utilise des routes en hash : on redirige vers /portfolio/#/career,
+      // et le routeur Vue affiche la page demandée ou sa propre page 404 stylée.
+      var base = '/portfolio'
+      var path = window.location.pathname
+      var rest = path.indexOf(base) === 0 ? path.slice(base.length) : path
+      window.location.replace(base + '/#' + (rest || '/') + window.location.search)
+    </script>
+    <style>
+      body { margin: 0; background: #f1f3f6; color: #0d1b2e; font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+      a { color: #0d1b2e; font-weight: 700; }
+      p { text-align: center; margin-top: 40vh; }
+    </style>
+  </head>
+  <body>
+    <p>Redirecting… <a href="/portfolio/">Back to the portfolio</a></p>
+  </body>
+</html>
